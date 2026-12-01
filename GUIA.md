@@ -1,5 +1,7 @@
 # Guia de RustLinux MPPT24
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Maquete publicada.
 
 Maquete HTML de uma página de boas-vindas.
